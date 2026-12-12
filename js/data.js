@@ -26,12 +26,17 @@ window.PORTFOLIO_DATA = {
     ]
   },
 
-  // Tautan profil eksternal (bisa tambah LinkedIn, Instagram, atau CV kapan saja)
+  // Tautan profil eksternal (bisa tambah Instagram atau CV kapan saja)
   sosial: [
     {
       nama: "GitHub",
       handle: "github.com/anggaaditiapermana",
       url: "https://github.com/anggaaditiapermana"
+    },
+    {
+      nama: "LinkedIn",
+      handle: "linkedin.com/in/anggaaditiapermana",
+      url: "https://www.linkedin.com/in/anggaaditiapermana/"
     }
   ],
 
