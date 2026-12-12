@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Angga Aditia Permana, Full-Stack Web Developer & Software Engineer. Berpengalaman dalam perancangan sistem, manajemen proyek, serta pengembangan aplikasi web end-to-end." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Angga Aditia Permana | Full-Stack Web Developer & Software Engineer" />
+  <meta property="og:description" content="Perancangan sistem, manajemen proyek, dan pengembangan aplikasi web end-to-end dari backend, database, hingga frontend." />
+  <meta property="og:image" content="assets/img/profile.jpg" />
+  <meta name="theme-color" content="#060A14" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060A14'/%3E%3Cpath d='M9 23L16 8L23 23M12 18.5H20' fill='none' stroke='%2338BDF8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <title>Angga Aditia Permana | Full-Stack Web Developer &amp; Software Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css?v=3" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a href="#utama" class="skip-link">Langsung ke konten utama</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Angga Aditia Permana">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text" id="nav-brand">Angga Aditia</span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Navigasi utama">
+        <ul class="nav__list">
+          <li><a href="#tentang" class="nav__link" data-nav="tentang">Tentang</a></li>
+          <li><a href="#proyek" class="nav__link" data-nav="proyek">Proyek</a></li>
+          <li><a href="#pengalaman" class="nav__link" data-nav="pengalaman">Pengalaman</a></li>
+          <li><a href="#sertifikasi" class="nav__link" data-nav="sertifikasi">Sertifikasi</a></li>
+          <li><a href="#kontak" class="nav__link" data-nav="kontak">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#kontak" class="btn btn--sm btn--primary">Hubungi Saya</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Navigasi seluler">
+        <ul class="mobile-drawer__list">
+          <li><a href="#tentang" class="mobile-drawer__link">Tentang</a></li>
+          <li><a href="#proyek" class="mobile-drawer__link">Proyek</a></li>
+          <li><a href="#pengalaman" class="mobile-drawer__link">Pengalaman</a></li>
+          <li><a href="#sertifikasi" class="mobile-drawer__link">Sertifikasi</a></li>
+          <li><a href="#kontak" class="mobile-drawer__link">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="utama">
+    <!-- Hero -->
+    <section class="hero" id="beranda">
+      <div class="hero__backdrop" aria-hidden="true"></div>
+      <div class="container hero__layout">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span id="hero-status">Terbuka untuk proyek baru &amp; kerja remote</span>
+          </div>
+
+          <p class="hero__role mono" id="hero-role">Full-Stack Web Developer &amp; Software Engineer</p>
+          <h1 class="hero__title" id="hero-name">Angga Aditia Permana</h1>
+          <p class="hero__lead" id="hero-lead">
+            Saya mengerjakan pengembangan perangkat lunak dan aplikasi web secara menyeluruh, mulai dari analisis kebutuhan, perancangan sistem, manajemen proyek, hingga implementasi backend, database, dan frontend.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#proyek" class="btn btn--primary">
+              <span>Lihat Proyek</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn--secondary" id="hero-copy-email">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span id="hero-copy-label">Salin Email</span>
+            </button>
+          </div>
+
+          <div class="hero__highlights" id="hero-highlights" aria-label="Ringkasan singkat"></div>
+          <div class="hero__socials" id="hero-socials" aria-label="Kontak cepat"></div>
+        </div>
+
+        <!-- Profile Card -->
+        <aside class="profile-card reveal" id="hero-profile-card" aria-label="Profil Angga Aditia Permana">
+          <div class="profile-card__top">
+            <div class="profile-portrait">
+              <img
+                src="assets/img/profile.jpg"
+                alt="Foto Angga Aditia Permana"
+                class="profile-portrait__img"
+                id="hero-photo"
+                width="604"
+                height="1024"
+                fetchpriority="high"
+              />
+            </div>
+
+            <div class="profile-card__identity">
+              <span class="profile-card__tag mono" id="hero-photo-badge">Full-Stack Dev</span>
+              <h2 class="profile-card__name" id="hero-photo-name">Angga Aditia Permana</h2>
+              <p class="profile-card__loc" id="hero-photo-loc">Indonesia</p>
+              <p class="profile-card__bio" id="hero-photo-bio">
+                Terbiasa menangani aplikasi web end-to-end, integrasi API, dan optimasi database.
+              </p>
+            </div>
+          </div>
+
+          <dl class="profile-facts" id="hero-specs"></dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Tentang & Tech Stack -->
+    <section class="section section--bordered" id="tentang">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">Tentang</p>
+          <h2 class="section__title">Sedikit tentang saya &amp; stack yang dipakai</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <div id="about-paragraphs" class="prose"></div>
+            <div class="focus-list" id="about-principles"></div>
+          </div>
+
+          <div class="skills-panel reveal">
+            <div class="skills-panel__head">
+              <h3 class="skills-panel__title">Tech Stack</h3>
+              <span class="mono skills-panel__sub">Sehari-hari</span>
+            </div>
+            <div class="skills-groups" id="skills-groups"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section class="section section--bordered" id="proyek">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="section__kicker mono">Proyek</p>
+            <h2 class="section__title">Beberapa proyek yang pernah dikerjakan</h2>
+          </div>
+
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter kategori proyek"></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Pengalaman -->
+    <section class="section section--bordered" id="pengalaman">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">Pengalaman</p>
+          <h2 class="section__title">Riwayat kerja &amp; pengerjaan proyek</h2>
+        </div>
+
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- Sertifikasi -->
+    <section class="section section--bordered" id="sertifikasi">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">Sertifikasi</p>
+          <h2 class="section__title">Sertifikasi &amp; pelatihan yang telah diselesaikan</h2>
+        </div>
+
+        <div class="certs-grid" id="certifications-grid"></div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section section--bordered" id="kontak">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-box__info">
+            <p class="section__kicker mono">Kontak</p>
+            <h2 class="section__title">Punya ide proyek atau butuh developer?</h2>
+            <p class="contact-box__desc" id="contact-desc">
+              Silakan hubungi lewat email atau langsung kirim pesan lewat form di sebelah. Biasanya saya balas di hari yang sama.
+            </p>
+
+            <div class="contact-direct">
+              <div class="contact-person">
+                <div class="contact-person__avatar-wrap">
+                  <img
+                    src="assets/img/profile.jpg"
+                    alt="Foto Angga Aditia Permana"
+                    class="contact-person__avatar"
+                    id="contact-avatar"
+                    loading="lazy"
+                    width="48"
+                    height="48"
+                  />
+                  <span class="contact-person__dot" aria-hidden="true"></span>
+                </div>
+                <div>
+                  <strong class="contact-person__name" id="contact-person-name">Angga Aditia Permana</strong>
+                  <span class="contact-person__status" id="contact-person-status">Terbuka untuk proyek baru &amp; kerja remote</span>
+                </div>
+              </div>
+
+              <div class="contact-channel">
+                <div>
+                  <span class="mono contact-channel__label">Email</span>
+                  <a href="mailto:anggaaditiapermana01@gmail.com" class="contact-channel__value" id="contact-email-link">anggaaditiapermana01@gmail.com</a>
+                </div>
+                <button type="button" class="btn btn--sm btn--secondary" id="contact-copy-email">Salin</button>
+              </div>
+
+              <div class="contact-links" id="contact-links" hidden></div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="input-nama" class="form-label">Nama</label>
+              <input type="text" id="input-nama" name="nama" class="form-input" placeholder="Nama kamu atau perusahaan" required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="input-email" class="form-label">Email</label>
+              <input type="email" id="input-email" name="email" class="form-input" placeholder="nama@email.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="input-pesan" class="form-label">Pesan</label>
+              <textarea id="input-pesan" name="pesan" rows="4" class="form-input form-textarea" placeholder="Ceritakan singkat proyek atau kebutuhanmu..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary btn--full">
+                <span>Kirim Pesan via Email</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        &copy; <span id="footer-year">2026</span> <span id="footer-name">Angga Aditia Permana</span>
+      </p>
+      <a href="#beranda" class="footer__top mono">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Detail Proyek Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-panel__head">
+        <div>
+          <span class="mono modal-panel__meta" id="modal-meta">2026 | Full-Stack</span>
+          <h3 class="modal-panel__title" id="modal-title">Judul Proyek</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Tutup detail proyek">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-panel__body" id="modal-body"></div>
+      <div class="modal-panel__foot" id="modal-foot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>
