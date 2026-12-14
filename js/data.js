@@ -135,31 +135,42 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  // Contoh sementara — nanti tinggal ganti dengan daftar proyek real milikmu
   proyek: [
     {
-      id: "manajemen-inventaris",
-      judul: "Aplikasi Manajemen Inventaris & Reservasi",
+      id: "basecamp-pribumi",
+      judul: "Basecamp PRIBUMI: Katalog Sewa Outdoor & Sistem Operasional",
       kategori: "Full-Stack",
-      jenis: "Web Application",
+      jenis: "Web Application & Admin Panel",
       tahun: "2026",
-      sorotan: "Multi-role & Realtime Stock",
+      status: "Aktif Dikembangkan",
+      akses: "Private Repo",
+      sorotan: "Katalog Sewa, Open Trip & Panel Admin",
       gambar: "",
       ringkasan:
-        "Sistem operasional berbasis web untuk mencatat stok barang, jadwal sewa, transaksi bertahap, dan laporan harian dengan pembagian hak akses pengguna.",
-      stack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Tailwind CSS"],
+        "Website katalog penyewaan alat outdoor dan sistem manajemen operasional terpadu untuk unit usaha outdoor di Kadudampit, Sukabumi. Mencakup sewa perlengkapan gunung, paket bundling, kamera, pendaftaran Open Trip/Tektok, jurnal edukasi, dan pengelolaan komunitas.",
+      stack: [
+        "Laravel 13",
+        "PHP 8.3+",
+        "MySQL 8",
+        "Filament v5",
+        "Livewire 4",
+        "Tailwind CSS 4",
+        "Vite 7",
+        "Pest & PHPStan Lv.8"
+      ],
       urlDemo: "#",
       urlRepo: "#",
       detail: {
         tantangan:
-          "Pencatatan stok dan pemesanan sebelumnya sering bentrok saat dipakai bersamaan dan susah dilacak kalau ada perubahan status.",
+          "Pengelolaan sewa perlengkapan outdoor, jadwal Open Trip, dan pertanyaan pelanggan sebelumnya berjalan manual di banyak jalur terpisah sehingga menyulitkan pengecekan katalog, pendataan peserta, serta manajemen konten operasional.",
         solusi:
-          "Menggunakan transaksi database dengan locking per baris, perhitungan total penuh di server, serta catatan riwayat aktivitas admin.",
+          "Membangun platform web terpadu menggunakan Laravel 13, Filament v5, dan Livewire 4 dengan pemisahan hak akses admin, katalog interaktif tanpa reload, widget asisten dinamis berbasis database, serta standar keamanan dan pengujian otomatis tingkat produksi. Proyek ini masih terus dikembangkan untuk penambahan fitur lanjutan.",
         fiturUtama: [
-          "Pengecekan ketersediaan stok otomatis agar tidak terjadi double-booking",
-          "Pembagian hak akses admin, staf, dan pengelola laporan",
-          "Export rekap transaksi dan ringkasan operasional",
-          "Pengujian otomatis untuk alur pemesanan dan pembayaran"
+          "Katalog sewa interaktif dengan pencarian & filter tanpa reload, galeri Lightbox, dan fitur Daftar Sewa multi-item terhubung ke WhatsApp admin",
+          "Pendaftaran Open Trip & Tektok langsung di website, lengkap dengan enkripsi data kesehatan peserta dan export manifest ke PDF/Excel",
+          "Panel admin operasional berbasis peran (superadmin & admin) untuk katalog alat, inventaris unit, pengaturan website, jurnal edukasi, galeri, dan log aktivitas",
+          "Asisten Cepat Basecamp (chat widget interaktif) yang menjawab pertanyaan harga, stok, paket, jadwal trip, dan lokasi secara dinamis dari database",
+          "Keamanan produksi & kualitas kode: proteksi brute-force, jalur admin dinamis berbasis .env, sanitasi anti-XSS, header CSP/HSTS, konversi gambar ke WebP, backup terenkripsi AES-256, serta 197 automated test (coverage 91%) dan Larastan Level 8"
         ]
       }
     },

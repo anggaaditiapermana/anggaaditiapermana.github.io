@@ -291,10 +291,12 @@
       }
 
       const coverTop = createEl("div", "project-card__cover-top");
-      coverTop.append(
-        createEl("span", "project-badge", project.kategori),
-        createEl("span", "project-year", project.tahun)
-      );
+      const badgeGroup = createEl("div", "project-badge-group");
+      badgeGroup.appendChild(createEl("span", "project-badge", project.kategori));
+      if (project.status) {
+        badgeGroup.appendChild(createEl("span", "project-status-badge", project.status));
+      }
+      coverTop.append(badgeGroup, createEl("span", "project-year", project.tahun));
 
       const coverBottom = createEl("div", "project-card__cover-bottom");
       coverBottom.append(
@@ -329,6 +331,8 @@
         repoLink.rel = "noopener noreferrer";
         repoLink.append(createEl("span", "", "Kode"), createArrowIcon());
         linksWrap.appendChild(repoLink);
+      } else if (project.akses) {
+        linksWrap.appendChild(createEl("span", "project-access-tag mono", project.akses));
       }
 
       if (project.urlDemo && project.urlDemo !== "#") {
