@@ -501,8 +501,11 @@
     grid.innerHTML = "";
 
     const list = Array.isArray(data.sertifikasi) ? data.sertifikasi : [];
+    const isSingle = list.length === 1;
+    grid.classList.toggle("certs-grid--single", isSingle);
+
     list.forEach((cert) => {
-      const card = createEl("article", "cert-card reveal");
+      const card = createEl("article", `cert-card reveal${isSingle ? " cert-card--featured" : ""}`);
 
       const media = createEl(
         "div",
@@ -514,7 +517,7 @@
         img.src = cert.gambar;
         img.alt = `Sertifikat ${cert.judul}`;
         img.loading = "lazy";
-        media.appendChild(img);
+        media.append(img, createEl("span", "cert-card__zoom-hint", "Klik untuk perbesar"));
         media.addEventListener("click", () => openCertModal(cert));
       } else {
         const top = createEl("div", "cert-card__media-top");
@@ -525,10 +528,24 @@
       }
 
       const body = createEl("div", "cert-card__body");
+
+      if (cert.gambar) {
+        const badges = createEl("div", "cert-card__badges");
+        if (cert.kategori) badges.appendChild(createEl("span", "project-badge", cert.kategori));
+        if (cert.tahun) badges.appendChild(createEl("span", "tag", `Berlaku ${cert.tahun}`));
+        body.appendChild(badges);
+      }
+
       body.append(
         createEl("h3", "cert-card__title", cert.judul),
-        createEl("p", "cert-card__issuer", `${cert.penerbit}${cert.gambar && cert.tahun ? ` • ${cert.tahun}` : ""}`)
+        createEl("p", "cert-card__issuer", cert.penerbit)
       );
+
+      if (cert.tanggalTerbit) {
+        const metaRow = createEl("div", "cert-card__meta-row");
+        metaRow.appendChild(createEl("span", "", `Terbit: ${cert.tanggalTerbit}`));
+        body.appendChild(metaRow);
+      }
 
       if (cert.ringkasan) {
         body.appendChild(createEl("p", "cert-card__desc", cert.ringkasan));
@@ -541,8 +558,8 @@
       const foot = createEl("div", "cert-card__foot");
       const detailBtn = createEl(
         "button",
-        "btn btn--sm btn--ghost",
-        cert.gambar ? "Lihat Sertifikat" : "Detail"
+        `btn btn--sm ${cert.gambar ? "btn--primary" : "btn--ghost"}`,
+        cert.gambar ? "Lihat Sertifikat Penuh" : "Detail"
       );
       detailBtn.type = "button";
       detailBtn.addEventListener("click", () => openCertModal(cert));

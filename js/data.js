@@ -278,41 +278,19 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  // Contoh sementara — nanti tinggal ganti dengan sertifikasi asli milikmu
-  // Kalau punya foto/gambar sertifikat, simpan di assets/img/certs/ lalu isi path-nya di field "gambar"
+  // Daftar sertifikasi resmi (bisa ditambah lagi kapan saja)
   sertifikasi: [
     {
-      judul: "Full-Stack Web Development",
-      penerbit: "Lembaga Pelatihan / Bootcamp",
-      tahun: "2025",
-      kategori: "Web Development",
+      judul: "Sertifikat Kompetensi BNSP: Analis Program (Program Analyst)",
+      penerbit: "Badan Nasional Sertifikasi Profesi (BNSP) · LSP Universitas Bina Sarana Informatika",
+      tahun: "2026 - 2029",
+      tanggalTerbit: "Jakarta, 19 Oktober 2026",
+      kategori: "Pengembang Perangkat Lunak",
       kredensialId: "",
-      gambar: "",
+      gambar: "assets/img/certs/bnsp-analis-program.jpg",
       urlKredensial: "#",
       ringkasan:
-        "Mencakup perancangan database, pengembangan backend API, autentikasi, serta pembuatan antarmuka frontend responsif."
-    },
-    {
-      judul: "Software Engineering & System Design",
-      penerbit: "Sertifikasi Kompetensi",
-      tahun: "2024",
-      kategori: "Software Engineering",
-      kredensialId: "",
-      gambar: "",
-      urlKredensial: "#",
-      ringkasan:
-        "Analisis kebutuhan sistem, pemodelan ERD dan alur bisnis, pola arsitektur aplikasi, serta praktik pengujian kode."
-    },
-    {
-      judul: "Project Management Dasar & Agile",
-      penerbit: "Pelatihan Profesional",
-      tahun: "2024",
-      kategori: "Project Management",
-      kredensialId: "",
-      gambar: "",
-      urlKredensial: "#",
-      ringkasan:
-        "Perencanaan scope proyek, penyusunan milestone dan timeline, manajemen risiko, serta kolaborasi tim berbasis Agile."
+        "Sertifikasi kompetensi nasional pada bidang Pengembang Perangkat Lunak (Software Development) dengan kualifikasi Analis Program (Program Analyst). Berlaku selama 3 tahun, mencakup analisis kebutuhan sistem, perancangan struktur dan alur program, hingga implementasi perangkat lunak terstruktur."
     }
   ],
 
