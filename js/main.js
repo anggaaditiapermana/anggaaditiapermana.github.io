@@ -537,6 +537,10 @@
         createEl("p", "edu-card__major", edu.jenjang)
       );
 
+      if (edu.prestasi) {
+        content.appendChild(createEl("div", "edu-card__achievement", edu.prestasi));
+      }
+
       if (edu.ringkasan) {
         content.appendChild(createEl("p", "edu-card__desc", edu.ringkasan));
       }
@@ -616,7 +620,8 @@
     grid.classList.toggle("certs-grid--single", isSingle);
 
     list.forEach((cert) => {
-      const card = createEl("article", `cert-card reveal${isSingle ? " cert-card--featured" : ""}`);
+      const isFeatured = isSingle || Boolean(cert.unggulan);
+      const card = createEl("article", `cert-card reveal${isFeatured ? " cert-card--featured" : ""}`);
 
       const media = createEl(
         "div",

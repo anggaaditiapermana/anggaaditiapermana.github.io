@@ -127,10 +127,10 @@ window.PORTFOLIO_DATA = {
         "ERD & Flowchart",
         "SDLC / Agile",
         "Project Management",
-        "Git",
-        "Postman",
-        "Testing & CI/CD",
-        "Figma / Notion"
+        "UI/UX Dasar",
+        "Figma & Canva",
+        "Git & Postman",
+        "Testing & CI/CD"
       ]
     }
   ],
@@ -292,11 +292,12 @@ window.PORTFOLIO_DATA = {
 
   pendidikan: [
     {
-      kampus: "Universitas Bina Sarana Informatika (UBSI)",
+      kampus: "Universitas Bina Sarana Informatika (Kampus Kota Sukabumi)",
       jenjang: "S1 Sistem Informasi",
-      periode: "2023 - Sekarang",
+      periode: "Sep 2023 - Sekarang",
       status: "Semester 7",
       ipk: "3.49 / 4.00 (Sementara)",
+      prestasi: "Lolos Program Talent Scouting Academy (TSA)",
       ringkasan:
         "Berfokus pada analisis dan perancangan sistem informasi, rekayasa perangkat lunak, manajemen proyek TI, basis data relasional, serta pengembangan aplikasi web end-to-end.",
       fokusKuliah: [
@@ -326,8 +327,8 @@ window.PORTFOLIO_DATA = {
     },
     {
       nama: "Himpunan Mahasiswa Sistem Informasi (HIMASI) UBSI",
-      jabatan: "Kepala Departemen Hubungan Kesejahteraan Mahasiswa",
-      periode: "Pengurus HIMASI",
+      jabatan: "Kepala Departemen Hubungan & Advokasi Kesejahteraan Mahasiswa",
+      periode: "Jan 2025 - Des 2025",
       status: "Kepala Departemen",
       ringkasan:
         "Memimpin departemen yang menjembatani aspirasi dan kesejahteraan mahasiswa Sistem Informasi, mengoordinasikan program komunikasi internal, serta membangun sinergi antar pengurus dan mahasiswa.",
@@ -353,9 +354,10 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  // Daftar sertifikasi resmi (bisa ditambah lagi kapan saja)
+  // Daftar sertifikasi & lisensi resmi
   sertifikasi: [
     {
+      unggulan: true,
       judul: "Sertifikat Kompetensi BNSP: Analis Program (Program Analyst)",
       penerbit: "Badan Nasional Sertifikasi Profesi (BNSP) · LSP Universitas Bina Sarana Informatika",
       tahun: "2026 - 2029",
@@ -366,6 +368,30 @@ window.PORTFOLIO_DATA = {
       urlKredensial: "#",
       ringkasan:
         "Sertifikasi kompetensi nasional pada bidang Pengembang Perangkat Lunak (Software Development) dengan kualifikasi Analis Program (Program Analyst). Berlaku selama 3 tahun, mencakup analisis kebutuhan sistem, perancangan struktur dan alur program, hingga implementasi perangkat lunak terstruktur."
+    },
+    {
+      judul: "Database Design",
+      penerbit: "Universitas Bina Sarana Informatika",
+      tahun: "2024",
+      tanggalTerbit: "14 Juni 2024",
+      kategori: "Basis Data",
+      kredensialId: "",
+      gambar: "",
+      urlKredensial: "#",
+      ringkasan:
+        "Lisensi kompetensi perancangan basis data relasional, mencakup pemodelan Entity Relationship Diagram (ERD), normalisasi tabel, relasi antar entitas, dan integritas skema data."
+    },
+    {
+      judul: "Database Programming with SQL",
+      penerbit: "Universitas Bina Sarana Informatika",
+      tahun: "2024",
+      tanggalTerbit: "14 Juni 2024",
+      kategori: "Basis Data & SQL",
+      kredensialId: "",
+      gambar: "",
+      urlKredensial: "#",
+      ringkasan:
+        "Lisensi pemrograman basis data menggunakan SQL, meliputi penulisan kueri kompleks, join, agregasi data, manipulasi transaksi (DML/DDL), dan pengelolaan objek database."
     }
   ],
 
