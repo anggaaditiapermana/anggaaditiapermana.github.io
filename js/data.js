@@ -253,39 +253,47 @@ window.PORTFOLIO_DATA = {
 
   pengalaman: [
     {
-      periode: "2024 - Sekarang",
-      tipe: "Freelance / Mandiri",
-      peran: "Full-Stack Web Developer",
-      organisasi: "Proyek Mandiri & Klien",
+      periode: "2026 - Sekarang",
+      tipe: "Magang",
+      peran: "Sekretaris & Full-Stack Web Developer",
+      organisasi: "Yayasan Pribumi Untuk Negeri",
       poin: [
-        "Mengerjakan aplikasi web end-to-end dengan stack yang menyesuaikan kebutuhan proyek, mulai dari React/Next.js, Vue, Node.js, hingga Laravel.",
-        "Menyusun skema database (SQL & NoSQL), integrasi API, autentikasi, sampai tampilan responsif.",
-        "Berkoordinasi langsung dengan pemilik usaha untuk mengubah proses kerja manual menjadi sistem web."
+        "Menjalankan tugas kesekretariatan yayasan, mulai dari pengelolaan administrasi, penyusunan dokumen, hingga koordinasi operasional antar unit.",
+        "Merancang dan membangun dua website resmi untuk unit di bawah yayasan, yaitu Basecamp PRIBUMI (katalog sewa outdoor & operasional) dan TBM (Taman Bacaan Masyarakat).",
+        "Menangani pengembangan secara menyeluruh dari pemetaan kebutuhan, desain database, pembangunan backend dan panel admin, hingga tampilan antarmuka."
       ],
-      stack: ["Next.js", "React", "Node.js", "Laravel", "PostgreSQL", "Tailwind CSS"]
+      stack: ["Laravel", "PHP", "MySQL", "Filament", "Livewire", "Tailwind CSS", "Administrasi"]
     },
     {
-      periode: "2022 - 2024",
-      tipe: "Full-Time",
-      peran: "Web Developer",
-      organisasi: "Tim Pengembangan Web",
+      periode: "Magang (1 Bulan)",
+      tipe: "Magang Instansi",
+      peran: "Programmer / Web Developer",
+      organisasi: "DISKOMINFO Kota Sukabumi",
       poin: [
-        "Mengembangkan antarmuka frontend interaktif serta integrasi REST API untuk portal internal dan layanan pelanggan.",
-        "Merapikan struktur kode lama dan menstandarkan komponen UI supaya pengembangan fitur baru lebih cepat.",
-        "Menangani deployment rutin, pemeliharaan server Linux, dan perbaikan bug harian."
+        "Bertanggung jawab merancang dan membangun website dinas untuk mendukung kebutuhan publikasi informasi instansi.",
+        "Menerjemahkan kebutuhan konten dan struktur layanan ke dalam antarmuka web yang rapi, responsif, dan mudah dikelola.",
+        "Berkoordinasi langsung dengan pembimbing lapangan dalam penyesuaian fitur, revisi tampilan, dan pengujian sebelum serah terima."
       ],
-      stack: ["TypeScript", "Vue.js", "Express.js", "PHP", "MySQL", "Docker"]
-    },
+      stack: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Web Development"]
+    }
+  ],
+
+  pendidikan: [
     {
-      periode: "2021 - 2022",
-      tipe: "Proyek",
-      peran: "Junior Web Developer",
-      organisasi: "Pengembangan Website & Sistem Informasi",
-      poin: [
-        "Membangun website profil usaha, sistem informasi berbasis web, serta pengelolaan konten dan formulir.",
-        "Mendalami desain database relasional, keamanan dasar web, dan kolaborasi kode menggunakan Git."
-      ],
-      stack: ["HTML5", "CSS3", "JavaScript", "PHP", "Bootstrap", "SQL"]
+      kampus: "Universitas Bina Sarana Informatika (UBSI)",
+      jenjang: "S1 Sistem Informasi",
+      periode: "2023 - Sekarang",
+      status: "Semester 7",
+      ipk: "3.49 / 4.00 (Sementara)",
+      ringkasan:
+        "Berfokus pada analisis dan perancangan sistem informasi, rekayasa perangkat lunak, manajemen proyek TI, basis data relasional, serta pengembangan aplikasi web end-to-end.",
+      fokusKuliah: [
+        "Analisis & Perancangan Sistem",
+        "Rekayasa Perangkat Lunak",
+        "Basis Data",
+        "Pemrograman Web",
+        "Manajemen Proyek TI"
+      ]
     }
   ],
 

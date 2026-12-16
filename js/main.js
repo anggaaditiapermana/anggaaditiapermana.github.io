@@ -489,6 +489,58 @@
     });
   }
 
+  function createGradCapIcon() {
+    return createSvgIcon(
+      [
+        { tag: "path", attrs: { d: "M22 10v6M2 10l10-5 10 5-10 5z" } },
+        { tag: "path", attrs: { d: "M6 12v5c3 3 9 3 12 0v-5" } }
+      ],
+      18
+    );
+  }
+
+  function renderEducation() {
+    const list = $("#education-list");
+    if (!list) return;
+    list.innerHTML = "";
+
+    const items = Array.isArray(data.pendidikan) ? data.pendidikan : [];
+    items.forEach((edu) => {
+      const card = createEl("article", "edu-card");
+
+      const left = createEl("div", "edu-card__meta");
+      const iconWrap = createEl("span", "edu-card__icon");
+      iconWrap.appendChild(createGradCapIcon());
+      left.append(iconWrap, createEl("div", "edu-card__period", edu.periode));
+
+      const badges = createEl("div", "edu-card__badges");
+      if (edu.status) badges.appendChild(createEl("span", "project-badge", edu.status));
+      if (edu.ipk) badges.appendChild(createEl("span", "edu-card__gpa", `IPK ${edu.ipk}`));
+      left.appendChild(badges);
+
+      const right = createEl("div", "edu-card__content");
+      right.append(
+        createEl("h3", "edu-card__campus", edu.kampus),
+        createEl("p", "edu-card__major", edu.jenjang)
+      );
+
+      if (edu.ringkasan) {
+        right.appendChild(createEl("p", "edu-card__desc", edu.ringkasan));
+      }
+
+      if (Array.isArray(edu.fokusKuliah) && edu.fokusKuliah.length > 0) {
+        const tagsWrap = createEl("div", "edu-card__tags");
+        edu.fokusKuliah.forEach((topic) => {
+          tagsWrap.appendChild(createEl("span", "tag", topic));
+        });
+        right.appendChild(tagsWrap);
+      }
+
+      card.append(left, right);
+      list.appendChild(card);
+    });
+  }
+
   function createAwardIcon() {
     return createSvgIcon(
       [
@@ -825,6 +877,7 @@
     renderProjectFilters();
     renderProjects();
     renderExperience();
+    renderEducation();
     renderCertifications();
     setupProfileTilt();
     setupModalEvents();
