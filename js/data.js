@@ -254,6 +254,18 @@ window.PORTFOLIO_DATA = {
   pengalaman: [
     {
       periode: "2026 - Sekarang",
+      tipe: "Kepemimpinan",
+      peran: "Direktur Utama",
+      organisasi: "Basecamp PRIBUMI (Unit Yayasan Pribumi Untuk Negeri)",
+      poin: [
+        "Memimpin operasional harian dan arah pengembangan unit usaha outdoor Basecamp PRIBUMI, termasuk layanan sewa alat, paket kegiatan, serta program Open Trip/Tektok.",
+        "Mengelola perencanaan kerja, koordinasi tim lapangan, dan pengembangan sistem digital serta website operasional Basecamp PRIBUMI secara berkelanjutan.",
+        "Menjaga sinergi operasional dan pelaporan antara unit Basecamp, pengurus Yayasan Pribumi Untuk Negeri, komunitas, dan mitra kegiatan."
+      ],
+      stack: ["Leadership", "Project Management", "System Design", "Laravel", "Operasional"]
+    },
+    {
+      periode: "Magang (3 Bulan)",
       tipe: "Magang",
       peran: "Sekretaris & Full-Stack Web Developer",
       organisasi: "Yayasan Pribumi Untuk Negeri",
