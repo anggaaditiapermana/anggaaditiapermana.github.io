@@ -1161,16 +1161,9 @@ button {
   gap: 6px;
 }
 
-/* Education & Organization Grid */
-.edu-org-grid {
-  margin-top: 44px;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  align-items: stretch;
-}
-
+/* Education & Organization */
 .edu-block {
+  margin-top: 40px;
   display: flex;
   flex-direction: column;
 }
@@ -1185,7 +1178,13 @@ button {
   display: flex;
   flex-direction: column;
   gap: 18px;
-  flex: 1;
+}
+
+.org-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
 }
 
 .edu-card {
@@ -1199,6 +1198,26 @@ button {
   backdrop-filter: blur(12px);
   border: 1px solid var(--line-accent);
   transition: border-color 220ms var(--ease), transform 220ms var(--ease);
+}
+
+.edu-card--wide {
+  display: grid;
+  grid-template-columns: 228px minmax(0, 1fr);
+  gap: 28px;
+  padding: 26px 28px;
+}
+
+.edu-card--wide .edu-card__meta {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.edu-card--wide .edu-card__meta-left {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
 }
 
 .edu-card:hover {
@@ -1918,7 +1937,8 @@ button {
   }
 
   .about-grid,
-  .edu-org-grid {
+  .org-grid,
+  .edu-card--wide {
     grid-template-columns: 1fr;
   }
 

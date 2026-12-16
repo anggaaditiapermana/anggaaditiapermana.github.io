@@ -323,6 +323,20 @@ window.PORTFOLIO_DATA = {
         "Manajemen Kegiatan",
         "Manajemen Risiko"
       ]
+    },
+    {
+      nama: "Himpunan Mahasiswa Sistem Informasi (HIMASI) UBSI",
+      jabatan: "Kepala Departemen Hubungan Kesejahteraan Mahasiswa",
+      periode: "Pengurus HIMASI",
+      status: "Kepala Departemen",
+      ringkasan:
+        "Memimpin departemen yang menjembatani aspirasi dan kesejahteraan mahasiswa Sistem Informasi, mengoordinasikan program komunikasi internal, serta membangun sinergi antar pengurus dan mahasiswa.",
+      fokus: [
+        "Manajemen Departemen",
+        "Komunikasi & Advokasi",
+        "Koordinasi Program",
+        "Kolaborasi Tim"
+      ]
     }
   ],
 

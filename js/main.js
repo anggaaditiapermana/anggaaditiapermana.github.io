@@ -518,7 +518,7 @@
 
     const items = Array.isArray(data.pendidikan) ? data.pendidikan : [];
     items.forEach((edu) => {
-      const card = createEl("article", "edu-card");
+      const card = createEl("article", "edu-card edu-card--wide");
 
       const top = createEl("div", "edu-card__meta");
       const topLeft = createEl("div", "edu-card__meta-left");
