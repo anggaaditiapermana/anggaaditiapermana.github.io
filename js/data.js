@@ -337,6 +337,19 @@ window.PORTFOLIO_DATA = {
         "Koordinasi Program",
         "Kolaborasi Tim"
       ]
+    },
+    {
+      nama: "GPAR (Generasi Penggiat Alam Rimba)",
+      jabatan: "Sekretaris",
+      periode: "2020 - 2021",
+      status: "Komunitas",
+      ringkasan:
+        "Mengelola administrasi kesekretariatan komunitas pecinta alam, pencatatan surat-menyurat dan dokumentasi kegiatan, serta mendukung koordinasi agenda lapangan antar anggota.",
+      fokus: [
+        "Administrasi & Arsip",
+        "Dokumentasi Kegiatan",
+        "Koordinasi Anggota"
+      ]
     }
   ],
 
