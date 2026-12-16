@@ -371,27 +371,27 @@ window.PORTFOLIO_DATA = {
     },
     {
       judul: "Database Design",
-      penerbit: "Universitas Bina Sarana Informatika",
+      penerbit: "Oracle Academy · Universitas Bina Sarana Informatika",
       tahun: "2024",
       tanggalTerbit: "14 Juni 2024",
-      kategori: "Basis Data",
+      kategori: "Oracle Academy · Basis Data",
       kredensialId: "",
       gambar: "",
       urlKredensial: "#",
       ringkasan:
-        "Lisensi kompetensi perancangan basis data relasional, mencakup pemodelan Entity Relationship Diagram (ERD), normalisasi tabel, relasi antar entitas, dan integritas skema data."
+        "Sertifikat pelatihan kolaborasi Oracle Academy & UBSI tentang perancangan basis data relasional, mencakup pemodelan Entity Relationship Diagram (ERD), normalisasi tabel, relasi antar entitas, dan integritas skema data."
     },
     {
       judul: "Database Programming with SQL",
-      penerbit: "Universitas Bina Sarana Informatika",
+      penerbit: "Oracle Academy · Universitas Bina Sarana Informatika",
       tahun: "2024",
       tanggalTerbit: "14 Juni 2024",
-      kategori: "Basis Data & SQL",
+      kategori: "Oracle Academy · SQL",
       kredensialId: "",
       gambar: "",
       urlKredensial: "#",
       ringkasan:
-        "Lisensi pemrograman basis data menggunakan SQL, meliputi penulisan kueri kompleks, join, agregasi data, manipulasi transaksi (DML/DDL), dan pengelolaan objek database."
+        "Sertifikat pelatihan kolaborasi Oracle Academy & UBSI tentang pemrograman basis data menggunakan SQL, meliputi penulisan kueri kompleks, join, agregasi data, manipulasi transaksi (DML/DDL), dan pengelolaan objek database."
     }
   ],
 
