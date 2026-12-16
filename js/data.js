@@ -309,6 +309,23 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
+  organisasi: [
+    {
+      nama: "MAPALA PELITA Universitas Bina Sarana Informatika",
+      jabatan: "Wakil Ketua",
+      periode: "2024 - 2025",
+      status: "Pengurus Inti",
+      ringkasan:
+        "Membantu memimpin jalannya organisasi mahasiswa pecinta alam kampus, mengoordinasikan program kerja antar divisi, manajemen kegiatan lapangan, serta pembinaan anggota.",
+      fokus: [
+        "Kepemimpinan Organisasi",
+        "Koordinasi Tim",
+        "Manajemen Kegiatan",
+        "Manajemen Risiko"
+      ]
+    }
+  ],
+
   // Daftar sertifikasi resmi (bisa ditambah lagi kapan saja)
   sertifikasi: [
     {

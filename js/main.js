@@ -499,6 +499,18 @@
     );
   }
 
+  function createUsersIcon() {
+    return createSvgIcon(
+      [
+        { tag: "path", attrs: { d: "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" } },
+        { tag: "circle", attrs: { cx: 9, cy: 7, r: 4 } },
+        { tag: "path", attrs: { d: "M23 21v-2a4 4 0 0 0-3-3.87" } },
+        { tag: "path", attrs: { d: "M16 3.13a4 4 0 0 1 0 7.75" } }
+      ],
+      18
+    );
+  }
+
   function renderEducation() {
     const list = $("#education-list");
     if (!list) return;
@@ -508,24 +520,25 @@
     items.forEach((edu) => {
       const card = createEl("article", "edu-card");
 
-      const left = createEl("div", "edu-card__meta");
+      const top = createEl("div", "edu-card__meta");
+      const topLeft = createEl("div", "edu-card__meta-left");
       const iconWrap = createEl("span", "edu-card__icon");
       iconWrap.appendChild(createGradCapIcon());
-      left.append(iconWrap, createEl("div", "edu-card__period", edu.periode));
+      topLeft.append(iconWrap, createEl("div", "edu-card__period", edu.periode));
 
       const badges = createEl("div", "edu-card__badges");
       if (edu.status) badges.appendChild(createEl("span", "project-badge", edu.status));
       if (edu.ipk) badges.appendChild(createEl("span", "edu-card__gpa", `IPK ${edu.ipk}`));
-      left.appendChild(badges);
+      top.append(topLeft, badges);
 
-      const right = createEl("div", "edu-card__content");
-      right.append(
+      const content = createEl("div", "edu-card__content");
+      content.append(
         createEl("h3", "edu-card__campus", edu.kampus),
         createEl("p", "edu-card__major", edu.jenjang)
       );
 
       if (edu.ringkasan) {
-        right.appendChild(createEl("p", "edu-card__desc", edu.ringkasan));
+        content.appendChild(createEl("p", "edu-card__desc", edu.ringkasan));
       }
 
       if (Array.isArray(edu.fokusKuliah) && edu.fokusKuliah.length > 0) {
@@ -533,10 +546,52 @@
         edu.fokusKuliah.forEach((topic) => {
           tagsWrap.appendChild(createEl("span", "tag", topic));
         });
-        right.appendChild(tagsWrap);
+        content.appendChild(tagsWrap);
       }
 
-      card.append(left, right);
+      card.append(top, content);
+      list.appendChild(card);
+    });
+  }
+
+  function renderOrganizations() {
+    const list = $("#organization-list");
+    if (!list) return;
+    list.innerHTML = "";
+
+    const items = Array.isArray(data.organisasi) ? data.organisasi : [];
+    items.forEach((org) => {
+      const card = createEl("article", "edu-card");
+
+      const top = createEl("div", "edu-card__meta");
+      const topLeft = createEl("div", "edu-card__meta-left");
+      const iconWrap = createEl("span", "edu-card__icon");
+      iconWrap.appendChild(createUsersIcon());
+      topLeft.append(iconWrap, createEl("div", "edu-card__period", org.periode));
+
+      const badges = createEl("div", "edu-card__badges");
+      if (org.status) badges.appendChild(createEl("span", "project-badge", org.status));
+      top.append(topLeft, badges);
+
+      const content = createEl("div", "edu-card__content");
+      content.append(
+        createEl("h3", "edu-card__campus", org.nama),
+        createEl("p", "edu-card__major", org.jabatan)
+      );
+
+      if (org.ringkasan) {
+        content.appendChild(createEl("p", "edu-card__desc", org.ringkasan));
+      }
+
+      if (Array.isArray(org.fokus) && org.fokus.length > 0) {
+        const tagsWrap = createEl("div", "edu-card__tags");
+        org.fokus.forEach((topic) => {
+          tagsWrap.appendChild(createEl("span", "tag", topic));
+        });
+        content.appendChild(tagsWrap);
+      }
+
+      card.append(top, content);
       list.appendChild(card);
     });
   }
@@ -878,6 +933,7 @@
     renderProjects();
     renderExperience();
     renderEducation();
+    renderOrganizations();
     renderCertifications();
     setupProfileTilt();
     setupModalEvents();
